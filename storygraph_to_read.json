@@ -10,9 +10,9 @@
       "format": "Hardcover",
       "rating": "",
       "tags": [
+        "fiction",
         "mystery",
-        "history",
-        "fiction"
+        "history"
       ]
     },
     {
@@ -25,8 +25,8 @@
       "format": "Hardcover",
       "rating": "",
       "tags": [
-        "history",
-        "fiction"
+        "fiction",
+        "history"
       ]
     },
     {
@@ -39,10 +39,10 @@
       "format": "Paperback",
       "rating": "",
       "tags": [
-        "classics",
         "philosophy",
-        "history",
-        "nonfiction"
+        "nonfiction",
+        "classics",
+        "history"
       ]
     }
   ],
@@ -57,8 +57,8 @@
       "format": "Hardcover",
       "rating": "",
       "tags": [
-        "history",
-        "fiction"
+        "fiction",
+        "history"
       ]
     },
     {
@@ -71,9 +71,9 @@
       "format": "Paperback",
       "rating": "",
       "tags": [
-        "short stories",
+        "fiction",
         "history",
-        "fiction"
+        "short stories"
       ]
     },
     {
@@ -86,9 +86,9 @@
       "format": "Hardcover",
       "rating": "",
       "tags": [
+        "fiction",
         "classics",
-        "history",
-        "fiction"
+        "history"
       ]
     }
   ],
@@ -103,10 +103,10 @@
       "format": "Paperback",
       "rating": "",
       "tags": [
+        "fiction",
         "classics",
         "poetry",
-        "history",
-        "fiction"
+        "history"
       ]
     },
     {
@@ -119,25 +119,26 @@
       "format": "Paperback",
       "rating": "",
       "tags": [
+        "nonfiction",
         "memoir",
-        "history",
-        "nonfiction"
+        "history"
       ]
     },
     {
       "id": "c1048c19-a1b9-4946-bc1f-ad7d7de0ef63",
       "title": "Maybe You Should Talk to Someone",
-      "author": "#1 Maybe You Should Talk to Someone Lori Gottlieb",
+      "author": "Lori Gottlieb",
       "cover": "https://covers.openlibrary.org/b/isbn/9781328662057-M.jpg?default=false",
       "pages": "415",
       "year": "2019",
       "format": "Hardcover",
       "rating": "",
       "tags": [
-        "psychology",
-        "memoir",
+        "self help",
         "history",
-        "nonfiction"
+        "memoir",
+        "nonfiction",
+        "psychology"
       ]
     }
   ]
